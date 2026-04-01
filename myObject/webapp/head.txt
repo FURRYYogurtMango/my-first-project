@@ -1,0 +1,8 @@
+<%@ page contentType="text/html;charset=UTF-8"%>
+<table width="100%" bgcolor="#CCCCFF">
+    <tr>
+        <td align="center"><a href="one.jsp">首页</a></td>
+        <td align="center"><a href="two.jsp">页面二</a></td>
+        <td align="center"><a href="three.jsp">页面三</a></td>
+    </tr>
+</table>
